@@ -1,1 +1,1 @@
-# coding-project-template
+This is a repository holding the code for the e-platnShopping final project from Coursera course Developing Front-End Apps with React
